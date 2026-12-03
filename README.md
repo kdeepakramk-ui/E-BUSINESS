@@ -6,7 +6,9 @@ The web app is split into `client/` (React + Vite) and `server/` (Express + Mong
 
 1. Copy `server/.env.example` to `server/.env` and set `JWT_SECRET`, `ADMIN_EMAIL`,
    `ADMIN_PASSWORD`, and `MONGODB_URI`. Keep `.env` files private.
-2. Start the API:
+2. Copy `client/.env.example` to `client/.env` for local development. Set
+   `VITE_API_URL` in Vercel to your deployed backend URL ending in `/api`.
+3. Start the API:
 
    ```powershell
    cd server
@@ -14,7 +16,7 @@ The web app is split into `client/` (React + Vite) and `server/` (Express + Mong
    npm start
    ```
 
-3. In another terminal, start the frontend:
+4. In another terminal, start the frontend:
 
    ```powershell
    cd client
